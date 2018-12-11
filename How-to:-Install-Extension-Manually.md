@@ -24,8 +24,7 @@ Follow the [instructions in the README for deploying the extension](https://gith
 
 Firefox does not like running unsigned extensions, so you'll need to run the extension in debug mode. Every time you restart the browser, it will be lost.
 
-* Go to `about:addons`
-* Click the gear near the top, and select "Debug add-ons"
+* Go to `about:debugging`
 * Click "Load Temporary Add-On" and select the `.zip` file you got from previous instructions.
 
 ### Opera
