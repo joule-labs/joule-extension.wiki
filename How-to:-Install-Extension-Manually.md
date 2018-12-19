@@ -20,7 +20,7 @@ Follow the [instructions in the README for deploying the extension](https://gith
 * Click "Load unpacked extension"
 * Select the folder that was created from unzipping the file.
 
-<small>Note that Brave is identical to Chrome for manual extension install</small>
+<sub>Note that Brave is identical to Chrome for manual extension install</sub>
 
 ### Firefox
 
