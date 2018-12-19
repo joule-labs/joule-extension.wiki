@@ -12,13 +12,15 @@ Follow the [instructions in the README for deploying the extension](https://gith
 
 ## Installing the Extension
 
-### Chrome
+### Chrome & Brave
 
 * Unzip the extension `.zip` file you got from the previous instructions.
 * Navigate to [`chrome://extensions`](chrome://extensions)
 * Toggle developer mode in the top right of the page
 * Click "Load unpacked extension"
 * Select the folder that was created from unzipping the file.
+
+<small>Note that Brave is identical to Chrome for manual extension install</small>
 
 ### Firefox
 
@@ -34,9 +36,3 @@ Firefox does not like running unsigned extensions, so you'll need to run the ext
 * Click "Developer mode" in the top right of the page
 * Click "Load unpacked extension"
 * Select the folder that was created from unzipping the file.
-
-### Brave
-
-Brave does not have an interface for loading extensions yet, so you'll need to [follow this guide](https://brave.com/loading-chrome-extensions-in-brave/).
-
-**Note**: this is a very developer-centric guide and may be difficult for less technical users.
