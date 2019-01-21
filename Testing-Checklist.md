@@ -51,7 +51,7 @@ You can generate fixed amount invoices on yalls.org, and any amount invoices wit
 
 1. Shows a valid on-chain address.
     * Re-opening shows the same on-chain address.
-    * Sending to on-chain address causes a new on-chain address to be generated.
+    * Sending to on-chain address increases node balance.
 1. Closing out password prompt shows a useful error.
 
 ### Settings
